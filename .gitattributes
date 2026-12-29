@@ -1,0 +1,10 @@
+# Keep LF in the repository and in every checkout: build.mjs compares the
+# generated client.js byte-for-byte, so CRLF checkout endings would fail --check.
+* text=auto eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.zip binary
+*.pptx binary
+*.docx binary

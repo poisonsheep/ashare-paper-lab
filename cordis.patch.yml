@@ -1,0 +1,4 @@
+- insert:
+    - id: local-ashare-paper-lab
+      name: '@local/ashare-paper-lab'
+      config: {}

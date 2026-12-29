@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Logs and editor / OS noise
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Local build or test output
+coverage/
+dist/
